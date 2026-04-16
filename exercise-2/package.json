@@ -1,0 +1,14 @@
+{
+  "name": "exercise-2-ticket-marketplace",
+  "version": "1.0.0",
+  "description": "Web2 and Web3 ticket marketplace using Hardhat, Ganache and web3.py",
+  "scripts": {
+    "test": "npx hardhat test",
+    "compile": "npx hardhat compile",
+    "deploy": "npx hardhat run scripts/deploy.js --network ganache"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.0"
+  }
+}
